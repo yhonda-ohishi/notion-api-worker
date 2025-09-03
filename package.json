@@ -7,12 +7,24 @@
 		"dev": "wrangler dev",
 		"start": "wrangler dev",
 		"test": "vitest",
+		"test:unit": "vitest run --config vitest.config.unit.ts",
+		"test:integration": "vitest run --config vitest.config.ts",
+		"test:coverage": "vitest run --coverage --config vitest.config.unit.ts",
+		"test:watch": "vitest watch",
 		"cf-typegen": "wrangler types"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"@types/node": "^24.3.0",
+		"@vitest/coverage-istanbul": "^3.2.4",
 		"typescript": "^5.5.2",
 		"vitest": "~3.2.0",
 		"wrangler": "^4.33.2"
+	},
+	"dependencies": {
+		"better-sqlite3": "^12.2.0",
+		"drizzle-orm": "^0.44.5",
+		"hono": "^4.9.5",
+		"zod": "^4.1.5"
 	}
 }
